@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Festival 2025</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+    <header>
+        <h1>Anime Festival 2025</h1>
+        <p>O maior evento de cultura otaku do ano!</p>
+        <p>Data: 01 de 03 julho | Local: VASCO VASQUES</p>
+    </header>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="palestrantes.html">Programação</a>
+        <a href="inscreva-se.html">Inscrever</a>
+    </nav>
+    <section id="inscricao" class="form-section">
+        <h2>Faça sua Inscrição</h2>
+        <p>Garanta sua participação no Anime Festival 2025 preenchendo o formulário abaixo.</p>
+        <form onsubmit="event.preventDefault(); validarFormulario();">
+            <input type="text" id="nome" name="nome" placeholder="Nome Completo" required>
+            <input type="email" id="email" name="email" placeholder="E-mail" required>
+            <input type="tel" id="telefone" name="telefone" placeholder="Telefone" pattern="[0-9]{10,11}" title="Digite apenas números, com 10 ou 11 dígitos" required>
+            <button type="submit">Inscrever-se</button>
+        </form>
+    </section>
+    <div id="inscricaoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <p>Inscrição realizada com sucesso!</p>
+        </div>
+    </div>
+    <script>
+        function validarFormulario() {
+            let nome = document.getElementById("nome").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let telefone = document.getElementById("telefone").value.trim();
+            
+            if (nome === "" || email === "" || telefone === "") {
+                alert("Por favor, preencha todos os campos.");
+                return;
+            }
+            openModal();
+        }
+        
+        function openModal() {
+            document.getElementById("inscricaoModal").style.display = "block";
+        }
+        
+        function closeModal() {
+            document.getElementById("inscricaoModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

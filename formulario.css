@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+header {
+    background-color: #0fa5eb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+p {
+    margin: 5px 0;
+    font-size: 1.2em;
+}
+nav {
+    background-color: #ff4d6d;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.2em;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+section {
+    padding: 20px;
+    line-height: 1.6;
+}
+.form-section {
+    background-color: #f9f9f9;
+    padding: 20px;
+    text-align: center;
+}
+.form-section form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+.form-section input {
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.form-section button {
+    background-color: #0fa5eb;
+    color: white;
+    padding: 10px;
+    font-size: 1.2em;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.form-section button:hover {
+    background-color: #0fa5eb;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+}
+.modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+.close {
+    color: #0fa5eb;
+    float: right;
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+}
